@@ -181,6 +181,22 @@ unrevived. See
 [Session 08 — The Tomb of the Two Dragons](sessions/08-2026-09-08-the-tomb-of-the-two-dragons.md)
 and [The Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md).
 
+**Session 09** finished the fight and opened the tomb. [Pip](wiki/characters/pip-tumblewhistle.md)
+got the **[warlock](wiki/npcs/the-warlock-at-the-tomb.md)** talking, Vaelor grappled him, and he
+**vanished, bloodied**; he is still at large. Boilerdang raised
+[Hederick](wiki/npcs/high-theocrat-hederick.md) again, and the "dragon" proved to be a **machine
+crewed by goblins**, which **overpressured and exploded**. The camp ran, except for a
+non-combatant **[archaeologist](wiki/npcs/the-archaeologist.md)** who helped the party. The
+**golden doors opened**, lifting the tomb's wards and starting a **flood**. Below, four speaking
+statues (crocodile, falcon, cat, jackal) tested the party; **all four stood down**, the last after
+Renob "booped" the crocodile on the nose with **[the Silver Arm](wiki/items/the-silver-arm.md)**,
+taken from the sarcophagus of a smith known only as *"He whose hand armed the world against
+wings."* Hederick **fled the tomb** mid-trial. A captured
+**[requisition order](wiki/documents/dragon-army-requisition-order.md)** proves the dragon army
+**shipped a dragon egg out under heavy guard**. **The session ended with combat over**, the party
+in the flooding tomb, and everyone at **level 8**. See
+[Session 09 — Parley at the Golden Doors](sessions/09-2026-09-15-parley-at-the-golden-doors.md).
+
 ## Major threads
 
 - **The gathering war** — unmarked black-banner armies massing eastward; their
@@ -212,11 +228,17 @@ and [The Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md)
   drowned; the way in is a swamp crossed by **stone roads beneath the water**, and the site is
   guarded by **a great evil**. See [The Disks of Mishakal](wiki/quests/the-disks-of-mishakal.md).
   **Session 07: the swamp's keeper is dead and the road is open — but a draconian scout and a
-  dragon are already in the swamp with them.**
-- **🐉 The dragon in the fog (new, Session 07)** — the campaign's first dragon, seen at a
+  dragon are already in the swamp with them.** **Sessions 08–09: roughly two days out, the party
+  found the dragon army had already sacked
+  [the Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md).**
+- **The stolen egg (new, Session 09)** — the dragon army took a **dragon egg** from the tomb
+  **under heavy guard**; its destination is unknown. See the
+  [Dragon Army Requisition Order](wiki/documents/dragon-army-requisition-order.md).
+- **🐉 The dragon in the fog (Session 07)** — the campaign's first dragon, seen at a
   distance across the swamp, which **turned and looked at the party.** No feet, no roar, no
   clear movement — the DM's own framing is *what they think they just saw.* Two characters
-  cannot willingly move toward it. See [The Dragon in the Fog](wiki/npcs/the-dragon-in-the-fog.md).
+  cannot willingly move toward it. **Session 09: the "dragon" at the tomb was a goblin-crewed
+  machine, now destroyed; whether it was the same thing seen in the fog is unknown.** See [The Dragon in the Fog](wiki/npcs/the-dragon-in-the-fog.md).
 - **The silent gods & the Seekers** — true divine power is thought long dead, yet
   Boilerdang's works; the theocratic Seekers brand all such power heresy. The Seekers answer
   to **[Lord Seeker Elistan](wiki/npcs/elistan.md)** at Haven, and the vanished constellations
@@ -232,13 +254,12 @@ and [The Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md)
   are now cached) — [Darken Wood](wiki/locations/darken-wood.md)
 - **The Drowned Swamp** (the drowned road to Xak Tsaroth, crossed island-to-island by
   submerged stone roads; its keeper the **[Heart of the Swamp](wiki/npcs/the-heart-of-the-swamp.md)**
-  killed in Session 07 and the fog thinned; **current location** — camped on the seventh
-  island) — [The Drowned Swamp](wiki/locations/the-drowned-swamp.md)
+  killed in Session 07 and the fog thinned) — [The Drowned Swamp](wiki/locations/the-drowned-swamp.md)
 - **Que-Shu** (Goldmoon & Riverwind's homeland, near Solace) — [Que-Shu](wiki/locations/que-shu.md)
 - **The Excavation Site** (watch station over the buried archive) —
   [The Excavation Site](wiki/locations/the-excavation-site.md)
 - **The Tomb of the Two Dragons** (a tomb in the swamp ~2 days short of Xak Tsaroth,
-  sacked by the dragon army and occupied by a warlock's camp; **current location — the party is
-  fighting here**) — [The Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md)
+  sacked by the dragon army; its occupying camp was routed in Session 09; **current location — the
+  party is inside, and it is flooding**) — [The Tomb of the Two Dragons](wiki/locations/the-tomb-of-the-two-dragons.md)
 - **Xak Tsaroth** (the site formerly known only as "X.T."; current destination) —
   [Xak Tsaroth](wiki/locations/xak-tsaroth.md)
