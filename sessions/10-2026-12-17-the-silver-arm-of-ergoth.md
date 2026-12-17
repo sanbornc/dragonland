@@ -79,6 +79,7 @@ over. The party was in the flooding lower chamber of
 - **🧹 [Malix](../wiki/characters/malix.md) flies to the middle** of the river and talks to the
   people on the raft. **They are worried**: they are **halfway across and cannot get any
   further.**
+- **👵 Aboard are an elderly woman, a middle-aged man and a teenage boy.**
 
 ## New facts learned
 
@@ -111,7 +112,7 @@ over. The party was in the flooding lower chamber of
 ## Loose threads
 
 - **Who is the new ferry master?** She has no name for him.
-- **Who are the three on the struggling ferry?**
+- **Who are the elderly woman, the man and the boy on the ferry?** No names recorded.
 - **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?
