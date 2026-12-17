@@ -13,7 +13,8 @@ rolled up in one place. Party convention: unclaimed loot defaults to the
 [party wagon](party-wagon.md) — this entry is a view onto that pool, organised by what it is
 rather than by which session it came from.
 
-**Excluded because it is claimed:** the [Oathkeeper's Blade](oathkeepers-blade.md)
+**Excluded because it is claimed:** the [Rootbound Band](rootbound-band.md)
+([Vaelor](../characters/vaelor-grinward.md), Session 10), the [Oathkeeper's Blade](oathkeepers-blade.md)
 ([Vaelor](../characters/vaelor-grinward.md), Session 02), the
 [Amulet of the Remembered Paw](amulet-of-the-remembered-paw.md)
 ([Boilerdang](../characters/boilerdang-criddlycrotch.md), Session 06), the **magic bone dice**
@@ -56,11 +57,8 @@ The unclaimed pile is split in two, and the split matters more than the list:
   restrained by plants or mud**; **once per long rest, a swim speed equal to your walking speed
   for 10 minutes.** **(Session 07 — no attunement decided at the table, and the party is still
   in a swamp heading for a drowned ruin.)**
-- **[Rootbound Band](rootbound-band.md)** — a wooden wristband; 1/long rest, reaction to stay
-  in place and standing when pushed, pulled or knocked prone. From Grumlash's sack.
-  **(Session 10 — unassigned.)**
 - **Session 10 valuables and coin:** **120 gp**, **four gemstones (25 gp each)**, and a
-  **map case** with an old map of the local waterways.
+  **map case** with an old map of the local waterways. Carried, not in the wagons.
 - **[The Silver Arm of Ergoth](the-silver-arm.md)** — an entire arm, shoulder to fingertips, in
   articulated plates of pale silver metal; **not a gauntlet, not armor**, untouched by age, and
   covered in **tiny runes** that, per [the archaeologist](../npcs/the-archaeologist.md), say it

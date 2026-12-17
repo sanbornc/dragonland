@@ -209,14 +209,16 @@ Taken from the camp and the tomb at
   - **The archaeologist's satchel:** **translated notes, charcoal rubbings, and sketches of the
     egg platform and the inner-door symbols.**
 
-## Session 10 — Grumlash's sack (party inventory)
+## Session 10 — Grumlash's sack (CARRIED, not in the wagons)
 
 A mud-caked sack inside [the ferry tollhouse](../locations/the-ferry-tollhouse.md). (Session 10)
+**The wagons are not with the party**, so this is all carried.
 
 - **Coin added:** **120 gp** in mixed toll coins.
 - **Valuables:** **four river-polished gemstones**, **25 gp each** (100 gp).
 - **Magic item:** **[Rootbound Band](rootbound-band.md)** — 1/long rest, reaction to avoid
-  being pushed, pulled or knocked prone. **Unassigned.**
+  being pushed, pulled or knocked prone. **Claimed by
+  [Vaelor](../characters/vaelor-grinward.md).**
 - **Curiosity:** a **waterproof leather map case** with an **old map of the local waterways.**
 - **Junk:** stolen belt buckles, cooking pots and mismatched boots.
 

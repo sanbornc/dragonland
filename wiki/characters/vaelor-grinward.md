@@ -49,6 +49,7 @@ his Biatches."**
 - Chain Mail, Shield, Longsword, 6× Javelin, Shortbow + 20 arrows, spare Greataxe
 - Healer's Kit, Holy Water, Amulet, soldier/traveler kit
 - **Note:** at the Hall of Oaths' Honor altar he offered a sword to pass the test (session 02); the Oathkeeper's Blade may be its return.
+- **[Rootbound Band](../items/rootbound-band.md)** (uncommon wristband) — taken in Session 10; 1/long rest, reaction to stay in place and standing when pushed, pulled or knocked prone.
 
 ## Personality & backstory
 - The structured personality fields (traits/ideals/bonds/flaws/appearance) are
@@ -77,5 +78,6 @@ his Biatches."**
 ## See also
 - [Dragonland — Campaign Overview](../../OVERVIEW.md) — party roster
 - [Oathkeeper's Blade](../items/oathkeepers-blade.md)
+- [Rootbound Band](../items/rootbound-band.md)
 - [Session 01 — Crimson Circus Crossover (Bridge Session)](../../sessions/01-2026-06-02-crimson-circus-crossover.md)
 - [Session 02 — Descending the Tower](../../sessions/02-2026-06-12-descending-the-tower.md)

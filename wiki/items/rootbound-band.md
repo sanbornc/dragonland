@@ -2,7 +2,7 @@
 name: Rootbound Band
 aliases: []
 type: item
-tags: [wondrous-item, uncommon, wristband, unclaimed]
+tags: [wondrous-item, uncommon, wristband]
 first-learned: session 10
 ---
 
@@ -21,7 +21,7 @@ A thick wooden wristband with a living root threaded through it.
 
   > For an instant, roots grow from your boots and grip the ground.
 
-- **Unassigned.** (Session 10)
+- **[Vaelor](../characters/vaelor-grinward.md) took it.** (Session 10)
 
 ## See also
 
