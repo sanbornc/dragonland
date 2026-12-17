@@ -126,7 +126,7 @@ over. The party was in the flooding lower chamber of
   - **Waterproof leather map case** with an old map of the local waterways
   - Stolen belt buckles, cooking pots and mismatched boots
   - **[Rootbound Band](../wiki/items/rootbound-band.md)**, an uncommon magic wristband. **[Vaelor](../wiki/characters/vaelor-grinward.md)
-    takes it.** The rest is carried: **the wagon is not with the party.**
+    takes it.** The rest goes in **Malix's Bag of Holding**; the wagon is not with the party.
 
 ## New facts learned
 

@@ -209,10 +209,11 @@ Taken from the camp and the tomb at
   - **The archaeologist's satchel:** **translated notes, charcoal rubbings, and sketches of the
     egg platform and the inner-door symbols.**
 
-## Session 10 — Grumlash's sack (CARRIED, not in the wagons)
+## Session 10 — Grumlash's sack (in Malix's Bag of Holding, not the wagons)
 
 A mud-caked sack inside [the ferry tollhouse](../locations/the-ferry-tollhouse.md). (Session 10)
-**The wagons are not with the party**, so this is all carried.
+**The wagons are not with the party**, so this goes in
+[Malix](../characters/malix.md)'s **Bag of Holding** (apart from the band Vaelor took).
 
 - **Coin added:** **120 gp** in mixed toll coins.
 - **Valuables:** **four river-polished gemstones**, **25 gp each** (100 gp).
