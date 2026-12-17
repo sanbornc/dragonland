@@ -119,7 +119,7 @@ over. The party was in the flooding lower chamber of
 - **💥 Grumlash attacks [Vaelor](../wiki/characters/vaelor-grinward.md)** and does some damage.
 - **✨ The Spirit Guardians damage Grumlash.**
 - **⚔️ Vaelor attacks.**
-- **💀 GRUMLASH IS KILLED.** *(Who landed the final blow is not recorded.)*
+- **💀 GRUMLASH IS KILLED.** **[Malix](../wiki/characters/malix.md) landed the killing blow with Fire Bolt.**
 
 ## New facts learned
 

@@ -12,7 +12,8 @@ first-learned: session 10
 A **troll**, and the **new ferry master** at [the ferry tollhouse](../locations/the-ferry-tollhouse.md)
 on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 
-> **💀 Status: DEAD.** Killed by the party in Session 10.
+> **💀 Status: DEAD.** Killed by the party in Session 10; [Malix](../characters/malix.md) landed the
+> killing blow with **Fire Bolt.**
 
 ## What we know
 
