@@ -22,6 +22,7 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 - **The party tricked him into thinking the three from the raft fell in the water.**
   (Session 10)
 - **He went to look, got angry, and declared that the party is his lunch now.** (Session 10)
+- **⚔️ The party rolled initiative and is fighting him.** (Session 10)
 
 ## Open questions
 

@@ -93,6 +93,9 @@ over. The party was in the flooding lower chamber of
 - **🎭 The party tricks [Grumlash](../wiki/npcs/grumlash.md) into thinking they fell in the
   water.**
 - **😠 Grumlash goes to look, gets angry, comes out and says the party is his lunch now.**
+- **⚔️ Initiative is rolled and the party fights Grumlash.**
+- **🏹 [Pip](../wiki/characters/pip-tumblewhistle.md) shoots him, or something like it.** *(The
+  exact attack and result are not recorded.)*
 
 ## New facts learned
 
