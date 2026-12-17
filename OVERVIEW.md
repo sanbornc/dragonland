@@ -191,7 +191,7 @@ non-combatant **[archaeologist](wiki/npcs/the-archaeologist.md)** who helped the
 statues (crocodile, falcon, cat, jackal) tested the party; **all four stood down**, the last after
 Renob "booped" the crocodile on the nose with **[the Silver Arm](wiki/items/the-silver-arm.md)**,
 taken from the sarcophagus of a smith known only as *"He whose hand armed the world against
-wings."* Hederick **fled the tomb** mid-trial. A captured
+wings."* Hederick **fled the tomb** mid-trial, but is **still with the party**. A captured
 **[requisition order](wiki/documents/dragon-army-requisition-order.md)** proves the dragon army
 **shipped a dragon egg out under heavy guard**. **The session ended with combat over**, the party
 in the flooding tomb, and everyone at **level 8**. See

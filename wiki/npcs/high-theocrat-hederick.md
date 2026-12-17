@@ -3,17 +3,18 @@ name: High Theocrat Hederick
 aliases: [Hederick]
 type: npc
 tags: [religion, authority, solace, captive, companion]
-status: ALIVE (sixth life, Session 09) — raised by Boilerdang at the tomb after his fifth death
+status: ALIVE and WITH THE PARTY (sixth life, Session 09) — raised by Boilerdang at the tomb after his fifth death
 first-learned: session 03
 ---
 
 # High Theocrat Hederick
 
-> **❤️ CURRENT STATUS: ALIVE (Session 09)** — **raised by
+> **❤️ CURRENT STATUS: ALIVE, AND STILL WITH THE PARTY (Session 09)** — **raised by
 > [Boilerdang](../characters/boilerdang-criddlycrotch.md)** at
 > [the Tomb of the Two Dragons](../locations/the-tomb-of-the-two-dragons.md), after being
 > killed there in Session 08 by a goblin's Wall of Fire. **Sixth life, fifth return.**
-> The man **cannot stay dead.**
+> The man **cannot stay dead.** He ran out of the tomb mid-trial, but **he is not lost** —
+> he is still travelling with the party. *(Confirmed by Charlie, 2026-12-17.)*
 >
 > *(Historical, end of Session 04:)* **Alive — the party's bound prisoner.** Across one night he
 > was **healed by the Staff (refused) → killed by Spiritual Weapon → revived → leapt to his
@@ -25,8 +26,9 @@ first-learned: session 03
 ## What we know
 
 - **🏃 ⚠️ THEN HE RAN OUT OF THE TOMB.** Having **led the way in**, he
-  **fled the temple** once the statues were active. **Where he went is not recorded** — and
-  he is the party's **captive.** (Session 09)
+  **fled the temple** once the statues were active. (Session 09)
+  **He did not get away from the party: he is still with them.** How he rejoined them is not
+  recorded. *(Confirmed by Charlie, 2026-12-17.)*
 - **🐦 A STATUE SINGLED HIM OUT.** In the lower chamber the **bird-headed statue** asked
   **him** — he was **right in front of it** — **“why do you seek the tomb”**.
   [Malix](../characters/malix.md) answered on his turn instead. (Session 09)
@@ -222,8 +224,8 @@ first-learned: session 03
 - Was he the **Seekers' supreme leader**, or one High Theocrat among several? (His death
   may leave a power vacuum — or bring a worse successor.)
 - Why did the party dislike him — past history, or just his manner?
-- **⚠️ Where is he now?** He **ran out of the tomb** and the party is **below ground
-  in a flooding chamber.** A captive, loose, outside. (Session 09)
+- **~~⚠️ Where is he now?~~** — **still with the party**, despite running out of the tomb in
+  Session 09. *(Confirmed by Charlie, 2026-12-17.)*
 - **⚠️ Why did he lead the way into the tomb, willingly?** A bound prisoner who has tried to
   kill himself to escape the party **volunteered to go first** into a flooding tomb.
   (Session 09)
