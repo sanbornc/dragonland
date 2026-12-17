@@ -18,6 +18,7 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 - **He is bigger than [the ferry woman](the-ferry-woman.md)**; he **ran her out** and took her
   position. (Session 10)
 - **He asks nine goat heads as toll:** *“no goats no boats.”* (Session 10) 🧩
+- **⚠️ He wants to eat the people on the raft and/or the party.** (Session 10)
 
 ## Open questions
 

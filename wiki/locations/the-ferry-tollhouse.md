@@ -22,6 +22,7 @@ A tollhouse for a river ferry, on the road the party believes leads to
 - **[Malix](../characters/malix.md) flew out and talked to the people on the raft.** They are
   **worried**, **halfway across** and **cannot get further.** (Session 10)
 - **The three aboard are an elderly woman, a middle-aged man and a teenage boy.** (Session 10)
+- **⚠️ Grumlash wants to eat them and/or the party.** (Session 10)
 - **[The ferry woman](../npcs/the-ferry-woman.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
 - **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with

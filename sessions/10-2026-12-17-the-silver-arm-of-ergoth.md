@@ -82,6 +82,7 @@ over. The party was in the flooding lower chamber of
 - **👵 Aboard are an elderly woman, a middle-aged man and a teenage boy.**
 - **🧌 [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md) asks the troll his name.**
   It is **[Grumlash](../wiki/npcs/grumlash.md).**
+- **🍖 Grumlash wants to eat the people on the raft, the party, or both.**
 
 ## New facts learned
 
