@@ -24,7 +24,7 @@ A tollhouse for a river ferry, on the road the party believes leads to
 - **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with
   it, and **it did not move.** (Session 10)
 - **The new ferry master is a large character who came out and asked for nine tolls; the toll
-  is a head.** He clarified that it is **goat heads.** (Session 10) 🧩
+  is a head.** He clarified that it is **goat heads**: *“no goats no boats.”* (Session 10) 🧩
 
 ## Open questions
 

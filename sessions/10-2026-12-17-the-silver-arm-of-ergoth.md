@@ -75,6 +75,7 @@ over. The party was in the flooding lower chamber of
 - **🏃 Renob runs and hides.**
 - **🐐 The large character is the new ferry master.** He clarifies that the toll is **goat
   heads** — nine of them.
+- **🚫 The ferry master says:** *“no goats no boats”*
 
 ## New facts learned
 
