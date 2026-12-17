@@ -26,6 +26,7 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 - **🔥 He is vulnerable to acid and fire**, learned from
   [Pip](../characters/pip-tumblewhistle.md)'s Hunter's Mark. (Session 10)
 - **💪 He is very tough.** (Session 10)
+- **🌳 He swings a tree, and has legendary actions**: he used one to swing it. (Session 10)
 
 ## Open questions
 

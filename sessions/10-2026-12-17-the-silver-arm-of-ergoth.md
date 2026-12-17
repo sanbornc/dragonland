@@ -103,6 +103,14 @@ over. The party was in the flooding lower chamber of
   Grumlash is vulnerable to acid and fire.** The party also knows he is **very tough.**
 - **🐺 [Malix](../wiki/characters/malix.md) summons a dire wolf to attack.**
 - **🗡️ [Riverwind](../wiki/npcs/riverwind.md) attacks and misses.**
+- **🏹 [Goldmoon](../wiki/npcs/goldmoon.md) misses as well.**
+- **💥 Grumlash attacks [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md)** and does
+  some damage.
+- **⚔️ [Vaelor](../wiki/characters/vaelor-grinward.md) hits twice.**
+- **✨ Boilerdang casts Spirit Guardians** and does some damage.
+- **🏹 [Pip](../wiki/characters/pip-tumblewhistle.md) hits** and does some damage.
+- **🌳 Grumlash uses a legendary action to swing his tree.** *(Target and result not yet
+  recorded.)*
 
 ## New facts learned
 
