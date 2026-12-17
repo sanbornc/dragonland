@@ -40,7 +40,7 @@ updating from everyone's sheets.)*
   See [Vaelor Grinward](wiki/characters/vaelor-grinward.md).
 - **Malix** — Tiefling Sorcerer 7 (Shadow Magic) *(now 8)*, TJ's character.
   See [Malix](wiki/characters/malix.md).
-- **Pip Tumblewhistle** — Halfling Ranger 7 (Hunter) *(now 8)*, Ryan's character.
+- **Pip Tumblewhistle** — Halfling Ranger 8 (Hunter), Ryan's character.
   See [Pip Tumblewhistle](wiki/characters/pip-tumblewhistle.md).
 
 Add new characters in `wiki/characters/` and list them here.

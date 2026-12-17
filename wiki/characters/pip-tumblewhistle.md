@@ -3,7 +3,7 @@ name: Pip Tumblewhistle
 aliases: []
 type: character
 player: Ryan Christensen
-class: Ranger 7 (Hunter)
+class: Ranger 8 (Hunter)
 race: Halfling
 background: Wayfarer (Criminal/Spy variant)
 alignment: unknown
@@ -16,18 +16,18 @@ first-learned: session 01
 Ryan Christensen's player character — a Halfling Hunter ranger and member of
 **"Boilerdang and his Biatches."** Built as a dedicated archer/scout.
 
-> ⚠️ **Level 8 as of Session 09** (party XP 35,060). The mechanics below are
-> **still the level 7 numbers** — update from the live sheet.
-
-## Mechanics (level 7, proficiency +3)
-- **HP** ~60 · **AC 18** (Studded Leather +1 + Dex + Cloak of Protection)
-- **Abilities:** STR 8 (−1) · DEX 18 (+4) · CON 14 (+2) · INT 10 (+0) · WIS 15 (+2) · CHA 12 (+1)
+## Mechanics (level 8, proficiency +3)
+- **HP** ~68 · **AC 18** (Studded Leather +1 + Dex + Cloak of Protection)
+- **Abilities:** STR 8 (−1) · DEX 19 (+4) · CON 14 (+2) · INT 10 (+0) · WIS 15 (+2) · CHA 12 (+1)
 - **Saves:** Str & Dex proficient, +1 to all saves (Cloak of Protection)
 - **Skills:** Insight, **Perception (expertise)**, Sleight of Hand, Stealth, Survival · **Tools:** Thieves' Tools
 - **Languages:** Common, Halfling, Dwarvish, Elvish, Goblin, Undercommon
-- **Fighting style:** Archery (+2 to ranged attacks) · **Feats:** Weapon Mastery, + ASIs
+- **Fighting style:** Archery (+2 to ranged attacks) · **Feats:** Weapon Mastery, **Sharpshooter** (level 8)
 - **Hunter:** Extra Attack, Hunter's Prey, **Defensive Tactics — Escape the
   Horde** (opportunity attacks against Pip are made with disadvantage) (level 7)
+- **Sharpshooter (level 8):** no disadvantage firing at long range, ignores
+  half and three-quarters cover, and may take −5 to the attack roll for +10
+  damage on a ranged weapon attack. (Also +1 DEX → 19; modifier stays +4.)
 
 ## Spellcasting (Wisdom) — save DC 13, attack +5
 - **Known:** Cure Wounds, Ensnaring Strike, Hunter's Mark, Longstrider,
