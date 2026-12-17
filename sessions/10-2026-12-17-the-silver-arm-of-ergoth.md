@@ -111,6 +111,8 @@ over. The party was in the flooding lower chamber of
 - **🏹 [Pip](../wiki/characters/pip-tumblewhistle.md) hits** and does some damage.
 - **🌳 Grumlash uses a legendary action to swing his tree.** *(Target and result not yet
   recorded.)*
+- **💋 [Renob](../wiki/characters/renob.md) cowers behind the rock, making out with
+  [Mara](../wiki/npcs/mara.md).**
 
 ## New facts learned
 

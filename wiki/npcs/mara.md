@@ -17,6 +17,8 @@ A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the
 - **She says she is strong from sending the ferry back and forth.** (Session 10)
 - **[Renob](../characters/renob.md) is attracted to her.** *(Charlie notes she is not
   attractive.)* (Session 10)
+- **Renob made out with her behind a rock** during the fight with [Grumlash](grumlash.md).
+  (Session 10)
 - **Under [Vaelor](../characters/vaelor-grinward.md)'s Zone of Truth**, asked why she is not
   acting as ferry master, she said **there is a new ferry master.** *(Whether she failed the
   saving throw is not recorded.)* (Session 10)
