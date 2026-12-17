@@ -179,7 +179,7 @@ Taken from the camp and the tomb at
   tokens.** *(⚠️ The running party total in this file is only reconciled through
   Session 03 — Boilerdang's D&D Beyond sheet is the live source.)*
 - **Magic items:**
-  - **[The Silver Arm](the-silver-arm.md)** — taken from the sarcophagus by
+  - **[The Silver Arm of Ergoth](the-silver-arm.md)** — taken from the sarcophagus by
     [Renob](../characters/renob.md). **Unassigned.**
   - **[Pale Blue Whetstone](pale-blue-whetstone.md)** — 1/long rest, **+1 to the next
     damage roll** with the weapon it is used on.

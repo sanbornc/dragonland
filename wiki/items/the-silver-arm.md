@@ -1,12 +1,12 @@
 ---
-name: The Silver Arm
-aliases: [the silver hand, the hand that forged salvation]
+name: The Silver Arm of Ergoth
+aliases: [the Silver Arm, the silver hand, the hand that forged salvation]
 type: item
 tags: [tomb, relic, silver, runes, unclaimed]
 first-learned: session 09
 ---
 
-# The Silver Arm
+# The Silver Arm of Ergoth
 
 Found in the sarcophagus in the lower chamber of
 **[the Tomb of the Two Dragons](../locations/the-tomb-of-the-two-dragons.md)**, where the
@@ -67,6 +67,8 @@ Recorded **verbatim** from the DM. 🧩
 
 ## What we know
 
+- **It is called the Silver Arm of Ergoth.** *(Reported by Charlie, 2026-12-17; how the party
+  learned the name is not recorded.)*
 - **An entire arm — shoulder to fingertips — in articulated plates of pale silver metal.**
   **Not a gauntlet. Not armor.** (Session 09)
 - **It is untouched by age**, while the body it lay with has gone to powder. (Session 09)
