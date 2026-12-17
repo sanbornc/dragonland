@@ -114,6 +114,8 @@ over. The party was in the flooding lower chamber of
 - **💋 [Renob](../wiki/characters/renob.md) cowers behind the rock, making out with
   [Mara](../wiki/npcs/mara.md).**
 - **🔮 [Malix](../wiki/characters/malix.md) attacks and hits.** His **dire wolf misses.**
+- **🗡️ [Riverwind](../wiki/npcs/riverwind.md) attacks and misses.
+  [Goldmoon](../wiki/npcs/goldmoon.md) misses as well.**
 
 ## New facts learned
 
