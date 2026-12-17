@@ -55,6 +55,17 @@ over. The party was in the flooding lower chamber of
   [Xak Tsaroth](../wiki/locations/xak-tsaroth.md).**
 - **🏛️ They see a building.**
 - **🔔 A bell tolls three times.** 🧩
+- **🍺 The party pretends to be drunk** as they approach the building.
+- **🤫 [A woman](../wiki/npcs/the-ferry-woman.md) tells them to be quiet.**
+- **🔭 Through a spy glass, [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md) sees**
+  that the building is [a tollhouse for a ferry](../wiki/locations/the-ferry-tollhouse.md).
+  The ferry is **in the middle of the river** with **three characters** aboard, trying to get
+  across and **struggling.**
+- **💘 [Renob](../wiki/characters/renob.md) is attracted to the woman.** *(She is not
+  attractive.)*
+- **💪 She says she is strong from sending the ferry back and forth.**
+- **⚖️ [Vaelor](../wiki/characters/vaelor-grinward.md) casts Zone of Truth**, and the party asks
+  why she is not acting as ferry master. **She says there is a new ferry master.**
 
 ## New facts learned
 
@@ -80,10 +91,15 @@ over. The party was in the flooding lower chamber of
 - **The Silver Arm belonged to the blacksmith who forged the dragonlances.**
   ([The Silver Arm of Ergoth](../wiki/items/the-silver-arm.md) ·
   [The Dragonlances](../wiki/quests/the-dragonlances.md))
+- **There is a ferry tollhouse on the way to Xak Tsaroth, and it has a new ferry master.**
+  ([The Ferry Tollhouse](../wiki/locations/the-ferry-tollhouse.md) ·
+  [The Ferry Woman](../wiki/npcs/the-ferry-woman.md))
 
 ## Loose threads
 
-- **What is the building**, and who or what rang the bell three times? 🧩
+- **Who is the new ferry master**, and why was the woman replaced?
+- **Who are the three on the struggling ferry?**
+- **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?
 - **Will the party try to forge the dragonlances?** Undecided.
 

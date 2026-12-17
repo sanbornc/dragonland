@@ -1,0 +1,32 @@
+---
+name: The Ferry Tollhouse
+aliases: [the river crossing]
+type: location
+tags: [ferry, river, xak-tsaroth-road]
+first-learned: session 10
+---
+
+# The Ferry Tollhouse
+
+A tollhouse for a river ferry, on the road the party believes leads to
+[Xak Tsaroth](xak-tsaroth.md). No name recorded for it or the river.
+
+## What we know
+
+- **A bell tolled three times** as the party came upon the building. *(Where the bell is, and
+  who rang it, is not recorded.)* (Session 10)
+- **It is a tollhouse for a ferry**, seen through a spy glass. (Session 10)
+- **The ferry is in the middle of the river**, with **three characters aboard** who are trying
+  to get across and **struggling.** (Session 10)
+- **[The ferry woman](../npcs/the-ferry-woman.md)** is here. She says **there is a new ferry
+  master.** (Session 10)
+
+## Open questions
+
+- **Who are the three on the ferry**, and why are they struggling? (Session 10)
+- **Who is the new ferry master?** (Session 10)
+
+## See also
+
+- [The Ferry Woman](../npcs/the-ferry-woman.md) · [Xak Tsaroth](xak-tsaroth.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

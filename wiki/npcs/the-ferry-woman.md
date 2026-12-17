@@ -1,0 +1,32 @@
+---
+name: The Ferry Woman
+aliases: [the former ferry master]
+type: npc
+tags: [ferry, xak-tsaroth-road, unnamed]
+first-learned: session 10
+---
+
+# The Ferry Woman
+
+A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the way to
+[Xak Tsaroth](../locations/xak-tsaroth.md). **Name unknown.**
+
+## What we know
+
+- **She told the party to be quiet** as they approached, pretending to be drunk. (Session 10)
+- **She says she is strong from sending the ferry back and forth.** (Session 10)
+- **[Renob](../characters/renob.md) is attracted to her.** *(Charlie notes she is not
+  attractive.)* (Session 10)
+- **Under [Vaelor](../characters/vaelor-grinward.md)'s Zone of Truth**, asked why she is not
+  acting as ferry master, she said **there is a new ferry master.** *(Whether she failed the
+  saving throw is not recorded.)* (Session 10)
+
+## Open questions
+
+- **Who is the new ferry master**, and why was she replaced? (Session 10)
+- **Why did she want the party to be quiet?** (Session 10)
+
+## See also
+
+- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)
