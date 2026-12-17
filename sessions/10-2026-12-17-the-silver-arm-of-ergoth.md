@@ -113,6 +113,7 @@ over. The party was in the flooding lower chamber of
   recorded.)*
 - **💋 [Renob](../wiki/characters/renob.md) cowers behind the rock, making out with
   [Mara](../wiki/npcs/mara.md).**
+- **🔮 [Malix](../wiki/characters/malix.md) attacks and hits.** His **dire wolf misses.**
 
 ## New facts learned
 
