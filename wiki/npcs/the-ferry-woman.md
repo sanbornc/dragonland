@@ -22,6 +22,7 @@ A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the
   saving throw is not recorded.)* (Session 10)
 - **She was run out by the new ferry master**, who **is bigger** and **took her position.**
   She has no name for him. (Session 10)
+- **She says the party should help the people stuck on the ferry.** (Session 10)
 
 ## Open questions
 

@@ -68,6 +68,7 @@ over. The party was in the flooding lower chamber of
   why she is not acting as ferry master. **She says there is a new ferry master.**
 - **❓ The party asks who the new ferry master is.** She has **no name for him.** He is
   **bigger**, he **ran her out**, and he **took her position.**
+- **🆘 She says the party should help the people stuck on the ferry.**
 
 ## New facts learned
 

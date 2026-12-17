@@ -17,7 +17,8 @@ A tollhouse for a river ferry, on the road the party believes leads to
   who rang it, is not recorded.)* (Session 10)
 - **It is a tollhouse for a ferry**, seen through a spy glass. (Session 10)
 - **The ferry is in the middle of the river**, with **three characters aboard** who are trying
-  to get across and **struggling.** (Session 10)
+  to get across and **struggling.** [The ferry woman](../npcs/the-ferry-woman.md) says the party
+  should help them. (Session 10)
 - **[The ferry woman](../npcs/the-ferry-woman.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
 
