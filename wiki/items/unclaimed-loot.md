@@ -58,11 +58,12 @@ The unclaimed pile is split in two, and the split matters more than the list:
   in a swamp heading for a drowned ruin.)**
 - **[The Silver Arm of Ergoth](the-silver-arm.md)** — an entire arm, shoulder to fingertips, in
   articulated plates of pale silver metal; **not a gauntlet, not armor**, untouched by age, and
-  covered in **tiny runes that have not been read.** Taken from the sarcophagus in
+  covered in **tiny runes** that, per [the archaeologist](../npcs/the-archaeologist.md), say it
+  **improves the ability to make magic weapons.** Taken from the sarcophagus in
   **[the Tomb of the Two Dragons](../locations/the-tomb-of-the-two-dragons.md)**.
   **⚠️ [Renob](../characters/renob.md) physically carries it** — he pulled it out, struck a
   statue with it, and "booped" the crocodile statue with it to end the fight — **but it is
-  recorded as unassigned**, and nothing is recorded about attunement, properties, or whether it
+  recorded as unassigned**, and nothing is recorded about attunement, exact mechanics, or whether it
   can be worn. **(Session 09.)**
 - **[Pale Blue Whetstone](pale-blue-whetstone.md)** — *"A small whetstone of pale blue stone
   that never seems to dull. Once per long rest, using it on a weapon gives **+1 to the next

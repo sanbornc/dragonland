@@ -180,7 +180,8 @@ Taken from the camp and the tomb at
   Session 03 — Boilerdang's D&D Beyond sheet is the live source.)*
 - **Magic items:**
   - **[The Silver Arm of Ergoth](the-silver-arm.md)** — taken from the sarcophagus by
-    [Renob](../characters/renob.md). **Unassigned.**
+    [Renob](../characters/renob.md). Its runes say it **improves the ability to make magic
+    weapons.** **Unassigned.**
   - **[Pale Blue Whetstone](pale-blue-whetstone.md)** — 1/long rest, **+1 to the next
     damage roll** with the weapon it is used on.
   - **[Scarab Charm](scarab-charm.md)** — 1/long rest, **add 1d4 to a failed Wisdom save.**

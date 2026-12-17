@@ -48,6 +48,9 @@ run.** **Name unknown.**
   **wards were up**; once the doors were open and the **protective spells lifted**, he came in.
   *(Sequence recorded as it happened — he did not say the wards were what stopped him.)*
   (Session 09)
+- **⚒️ The party interviewed him about [the Silver Arm](../items/the-silver-arm.md).** He says
+  its **runes say it improves the ability to make magic weapons.**
+  *(Reported by Charlie, 2026-12-17.)*
 
 ## Probable connection to Session 08 *(inference — not stated at the table)*
 
@@ -85,6 +88,7 @@ against force, is not established.**
 - [The Tomb of the Two Dragons](../locations/the-tomb-of-the-two-dragons.md)
 - [The Warlock at the Tomb](the-warlock-at-the-tomb.md) — the camp's leader, vanished bloodied
 - [The Dragon in the Fog](the-dragon-in-the-fog.md) — the machine whose explosion routed the camp
+- [The Silver Arm of Ergoth](../items/the-silver-arm.md) — he explained its runes
 - [Wooden Mishakal Token](../items/wooden-mishakal-token.md) — he has "the other part"
 - [Session 08 — The Tomb of the Two Dragons](../../sessions/08-2026-09-08-the-tomb-of-the-two-dragons.md)
 - [Session 09 — Parley at the Golden Doors](../../sessions/09-2026-09-15-parley-at-the-golden-doors.md)

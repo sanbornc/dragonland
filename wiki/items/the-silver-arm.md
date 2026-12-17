@@ -73,7 +73,10 @@ Recorded **verbatim** from the DM. 🧩
   **Not a gauntlet. Not armor.** (Session 09)
 - **It is untouched by age**, while the body it lay with has gone to powder. (Session 09)
 - **It bears tiny runes**, hammered so finely they are almost invisible until light catches
-  them. **Not yet read.** (Session 09)
+  them. (Session 09)
+- **⚒️ The runes say it improves the ability to make magic weapons**, according to
+  [the archaeologist](../npcs/the-archaeologist.md), whom the party interviewed. The exact
+  wording and any game mechanics are not recorded. *(Reported by Charlie, 2026-12-17.)*
 - **The occupant of the sarcophagus is gone** — dust, linen, and fragments of bone near the
   shoulders and ribs. (Session 09)
 - **The tomb is pre-Cataclysm; the sarcophagus is much newer**, per
@@ -94,11 +97,13 @@ Recorded **verbatim** from the DM. 🧩
 - **⚒️ It belonged to a SMITH**, named on the
   [funerary tablet](../documents/funerary-inscription-tablet.md) only as **“He whose hand
   armed the world against wings.”** (Session 09)
-- **Nothing is recorded about attunement, properties, or whether it can be worn.**
+- **Nothing is recorded about attunement, exact mechanics, or whether it can be worn.**
 
 ## Open questions 🧩
 
-- **What do the runes say?** Not yet read.
+- **~~What do the runes say?~~** — that it **improves the ability to make magic weapons**, per
+  the archaeologist. *(Reported by Charlie, 2026-12-17.)*
+- **How does it improve that, in game terms** — and does it have to be worn or attuned to?
 - **"Not the first"** — not the first *what*? 🧩
 - **Whose arm was it?** A **smith** — **unnamed by design** on the funerary tablet.
   **What did he forge, and does any of it survive?**

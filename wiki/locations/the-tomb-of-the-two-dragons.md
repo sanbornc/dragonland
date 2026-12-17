@@ -255,8 +255,9 @@ down.**
   matches it? (Session 09)
 - **⚰️ Who is in the sarcophagus, and who placed a much newer burial in a pre-Cataclysm tomb?**
   (Session 09)
-- **🤍 What do the runes on [the silver arm](../items/the-silver-arm.md) say?**
-  (Session 09)
+- **~~🤍 What do the runes on [the silver arm](../items/the-silver-arm.md) say?~~** — that it
+  **improves the ability to make magic weapons**, per
+  [the archaeologist](../npcs/the-archaeologist.md). *(Reported by Charlie, 2026-12-17.)*
 - **“Not the first” — not the first what?** (Session 09)
 - **🐦 Why did the bird statue address Hederick?** (Session 09)
 - **🗣️ Who or what spoke when Dispel Magic was cast?** (Session 09)
