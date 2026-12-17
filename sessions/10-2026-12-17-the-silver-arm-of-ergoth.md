@@ -92,6 +92,7 @@ over. The party was in the flooding lower chamber of
 - **🧹 Malix brings Orin across.** All three are off the ferry.
 - **🎭 The party tricks [Grumlash](../wiki/npcs/grumlash.md) into thinking they fell in the
   water.**
+- **😠 Grumlash goes to look, gets angry, comes out and says the party is his lunch now.**
 
 ## New facts learned
 
