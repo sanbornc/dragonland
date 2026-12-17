@@ -96,6 +96,8 @@ over. The party was in the flooding lower chamber of
 - **⚔️ Initiative is rolled and the party fights Grumlash.**
 - **🏹 [Pip](../wiki/characters/pip-tumblewhistle.md) shoots him and hits.** Grumlash takes some
   damage.
+- **🙈 [Renob](../wiki/characters/renob.md), next, continues to hide by
+  [Mara](../wiki/npcs/mara.md).**
 
 ## New facts learned
 
