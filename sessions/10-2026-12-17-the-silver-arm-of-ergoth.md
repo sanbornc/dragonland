@@ -83,6 +83,8 @@ over. The party was in the flooding lower chamber of
 - **🧌 [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md) asks the troll his name.**
   It is **[Grumlash](../wiki/npcs/grumlash.md).**
 - **🍖 Grumlash wants to eat the people on the raft, the party, or both.**
+- **🧹 [Malix](../wiki/characters/malix.md) brings the elderly woman across.** Her name is
+  **[Sister Annette](../wiki/npcs/sister-annette.md).**
 
 ## New facts learned
 
@@ -115,7 +117,7 @@ over. The party was in the flooding lower chamber of
 ## Loose threads
 
 - **Who is the new ferry master?** She has no name for him.
-- **Who are the elderly woman, the man and the boy on the ferry?** No names recorded.
+- **Who are the man and the boy still on the ferry?** No names recorded.
 - **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?

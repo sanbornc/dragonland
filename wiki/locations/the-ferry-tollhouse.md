@@ -23,6 +23,8 @@ A tollhouse for a river ferry, on the road the party believes leads to
   **worried**, **halfway across** and **cannot get further.** (Session 10)
 - **The three aboard are an elderly woman, a middle-aged man and a teenage boy.** (Session 10)
 - **⚠️ Grumlash wants to eat them and/or the party.** (Session 10)
+- **[Malix](../characters/malix.md) brought the elderly woman,
+  [Sister Annette](../npcs/sister-annette.md), across.** (Session 10)
 - **[The ferry woman](../npcs/the-ferry-woman.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
 - **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with
@@ -32,7 +34,7 @@ A tollhouse for a river ferry, on the road the party believes leads to
 
 ## Open questions
 
-- **Who are the three on the ferry** (names, business), and what is stopping them? (Session 10)
+- **Who are the man and the boy**, and what is stopping the ferry? (Session 10)
 - **Why does Grumlash want goat heads?** (Session 10)
 - **Why did the ferry not move?** (Session 10)
 
