@@ -51,8 +51,8 @@ over. The party was in the flooding lower chamber of
 
 ### The next day — on the road
 
-- **🚶 The party is travelling**, following **tracks they believe head to the city.** *(Which
-  city is not stated.)*
+- **🚶 The party is travelling**, following **tracks they believe head to
+  [Xak Tsaroth](../wiki/locations/xak-tsaroth.md).**
 - **🏛️ They see a building.**
 - **🔔 A bell tolls three times.** 🧩
 
