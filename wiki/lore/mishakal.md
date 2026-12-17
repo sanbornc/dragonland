@@ -43,6 +43,9 @@ first-learned: session 03 (confiscated token)
   and labelled it a **"false god token"** (Session 03) — and the party carried it as junk
   loot in the [wagon](../items/party-wagon.md) for three sessions. They have been branding
   the *true* goddess false while hunting her relic across the region.
+- **She is one of the gods alongside Paladine and Takhisis**, whose constellations are missing
+  from the sky. Whether Mishakal has a constellation, or whether it is missing too, is not
+  recorded. (Session 10)
 
 ## Open questions
 
@@ -64,3 +67,4 @@ first-learned: session 03 (confiscated token)
 - [Divine power in the world](../lore/divine-power.md) · [The Seekers](../factions/the-seekers.md) ·
   [Boilerdang Criddlycrotch](../characters/boilerdang-criddlycrotch.md) ·
   [Miracle-bearers](miracle-bearers.md) · [Session 03](../../sessions/03-2026-06-23-the-friendly-bears.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

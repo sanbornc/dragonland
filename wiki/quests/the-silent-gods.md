@@ -52,10 +52,12 @@ power fraud or heresy. The party has just openly used it against them.
   (Session 06)
 - **⭐ The missing stars have names (Session 10).** [The archaeologist](../npcs/the-archaeologist.md),
   who has charted them, says the two missing constellations are **Paladine, the Valiant
-  Warrior**, and **Takhisis, the Queen of Darkness**. The gods were supposedly gone, *“but their
+  Warrior** (the **Dragon** of Session 05), and **Takhisis, the Queen of Darkness**. The gods were supposedly gone, *“but their
   stars were still there”* — until now. *“The old stories say that when a god leaves the
   heavens, it is because they have come into the world.”* This backs up what the
   [Forest Master](../npcs/the-forest-master.md) said in Session 06.
+- **[Mishakal](../lore/mishakal.md) is another of the gods**, alongside Paladine and Takhisis.
+  (Session 10)
 
 ## Open questions
 - **Where in the world are Paladine and Takhisis now**, if the old stories are true? (Session 10)

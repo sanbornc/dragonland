@@ -20,7 +20,8 @@ first-learned: session 02 (2026-06-12)
   carrying black-claw shields and Draconic order-tokens. (Session 05)
 - **[The archaeologist](../npcs/the-archaeologist.md) names the missing constellations as
   Paladine, the Valiant Warrior, and Takhisis, the Queen of Darkness**, and says legend holds
-  that a god who leaves the heavens has come into the world. (Session 10)
+  that a god who leaves the heavens has come into the world. **The Valiant Warrior is the
+  Dragon constellation** recorded in Session 05. (Session 10)
 
 ## Why it matters
 - It ties the **Black Banners' war** to a draconic prophecy — their march may be a sign of, a cause of, or a servant to the dragons' return. ([Black Banners](../factions/black-banners.md))
@@ -32,9 +33,8 @@ first-learned: session 02 (2026-06-12)
 - ~~Who are the "scaled children of forgotten fire" — true dragons, draconians, or something else?~~ **Answered Session 05: [draconians](../npcs/draconians.md)** — winged, reptilian, cloaked creatures that serve the Black Banners and die into stone. Whether *true* dragons follow is still open.
 - Is the buried archive's hidden knowledge connected to the prophecy?
 - The **Queen of Darkness** constellation vanished alongside the Dragon — is her return (a dark god?) bound up with the draconians' rise? (Session 05)
-- **⚠️ Are the Dragon and the Valiant Warrior the same constellation?** Session 05 recorded the
-  **Dragon** as missing; the archaeologist says **the Valiant Warrior**. Both accounts agree on
-  the Queen of Darkness. (Session 10)
+- ~~Are the Dragon and the Valiant Warrior the same constellation?~~ **Yes** — both are
+  **Paladine's**. (Session 10)
 
 ## See also
 - [The Dragon Prophecy (Brittle Parchment)](../documents/dragon-prophecy-parchment.md) · [Black Banners](../factions/black-banners.md) · [Draconians](../npcs/draconians.md)

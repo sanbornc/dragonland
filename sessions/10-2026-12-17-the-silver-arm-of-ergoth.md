@@ -40,6 +40,9 @@ over. The party was in the flooding lower chamber of
   > *They look toward the tomb.*
 
   *(Recorded exactly as presented. **No interpretation logged.** — 🧩)*
+- **The Valiant Warrior is the Dragon.** Paladine's constellation is the one Session 05 recorded
+  as the **Dragon**, so both accounts describe the same two missing constellations.
+- **[Mishakal](../wiki/lore/mishakal.md) is another of the gods.**
 
 ## New facts learned
 
@@ -51,18 +54,18 @@ over. The party was in the flooding lower chamber of
   ([The Silver Arm of Ergoth](../wiki/items/the-silver-arm.md) ·
   [The Archaeologist](../wiki/npcs/the-archaeologist.md))
 - **The two missing constellations are named: Paladine, the Valiant Warrior, and Takhisis, the
-  Queen of Darkness**, per the archaeologist's star charts.
+  Queen of Darkness**, per the archaeologist's star charts. **The Valiant Warrior is the
+  Dragon** from Session 05.
   ([The Silent Gods & the Seekers](../wiki/quests/the-silent-gods.md) ·
   [The Dragon Prophecy](../wiki/lore/the-dragon-prophecy.md))
 - **Legend says that when a god leaves the heavens, it has come into the world.** This is a
   second source for what the [Forest Master](../wiki/npcs/the-forest-master.md) told the party
   in Session 06.
+- **Mishakal is another of the gods**, alongside Paladine and Takhisis.
+  ([Mishakal](../wiki/lore/mishakal.md))
 
 ## Loose threads
 
-- **⚠️ Which constellations are missing?** Session 05 recorded the **Queen of Darkness** and the
-  **Dragon**; the archaeologist names the **Queen of Darkness** and the **Valiant Warrior**.
-  Whether the Dragon and the Valiant Warrior are the same constellation is not established.
 - **Why did the archaeologist look toward the tomb?** 🧩
 - **How did Hederick rejoin the party**, and why did he run?
 - **What does the arm do in game terms** — and does it have to be worn or attuned to?
