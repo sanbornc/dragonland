@@ -66,6 +66,8 @@ over. The party was in the flooding lower chamber of
 - **💪 She says she is strong from sending the ferry back and forth.**
 - **⚖️ [Vaelor](../wiki/characters/vaelor-grinward.md) casts Zone of Truth**, and the party asks
   why she is not acting as ferry master. **She says there is a new ferry master.**
+- **❓ The party asks who the new ferry master is.** She has **no name for him.** He is
+  **bigger**, he **ran her out**, and he **took her position.**
 
 ## New facts learned
 
@@ -97,7 +99,7 @@ over. The party was in the flooding lower chamber of
 
 ## Loose threads
 
-- **Who is the new ferry master**, and why was the woman replaced?
+- **Who is the new ferry master?** She has no name for him.
 - **Who are the three on the struggling ferry?**
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?

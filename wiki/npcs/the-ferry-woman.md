@@ -20,10 +20,12 @@ A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the
 - **Under [Vaelor](../characters/vaelor-grinward.md)'s Zone of Truth**, asked why she is not
   acting as ferry master, she said **there is a new ferry master.** *(Whether she failed the
   saving throw is not recorded.)* (Session 10)
+- **She was run out by the new ferry master**, who **is bigger** and **took her position.**
+  She has no name for him. (Session 10)
 
 ## Open questions
 
-- **Who is the new ferry master**, and why was she replaced? (Session 10)
+- **Who is the new ferry master?** (Session 10)
 - **Why did she want the party to be quiet?** (Session 10)
 
 ## See also
