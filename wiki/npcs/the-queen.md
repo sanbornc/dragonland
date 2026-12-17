@@ -16,9 +16,12 @@ first-learned: recovered documents
   is an old god now entering the world, the war the party has tracked since Session 01 may be
   a **god's** war rather than a kingdom's. *(Inference — the Forest Master did not say this;
   ask her outright.)*
+  **Session 10:** [the archaeologist](the-archaeologist.md) names the Queen of Darkness as
+  **Takhisis**, a god. Whether she is *this* Queen is still not established.
 - Is the Queen behind the black-banner armies — now named a **dragon army** — opposed to
   them, or unrelated?
 - What realm does she rule?
 
 ## See also
 - [Black Banners](../factions/black-banners.md) · [The Gathering War](../lore/the-gathering-war.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

@@ -200,7 +200,9 @@ in the flooding tomb, and everyone at **level 8**. See
 **Session 10** (in progress) picks up after the trial. The arm is named
 **[the Silver Arm of Ergoth](wiki/items/the-silver-arm.md)**, and
 [the archaeologist](wiki/npcs/the-archaeologist.md) says its runes say it **improves the ability
-to make magic weapons**. See
+to make magic weapons**. He also names the two missing constellations as **Paladine, the Valiant
+Warrior**, and **Takhisis, the Queen of Darkness**, and says legend holds that a god who leaves
+the heavens has come into the world. See
 [Session 10 — The Silver Arm of Ergoth](sessions/10-2026-12-17-the-silver-arm-of-ergoth.md).
 
 ## Major threads

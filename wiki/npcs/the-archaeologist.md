@@ -51,6 +51,11 @@ run.** **Name unknown.**
 - **⚒️ The party interviewed him about [the Silver Arm](../items/the-silver-arm.md).** He says
   its **runes say it improves the ability to make magic weapons.**
   (Session 10)
+- **⭐ He charts the stars, as his teacher did.** Asked about the missing constellations, he
+  named them as **Paladine, the Valiant Warrior**, and **Takhisis, the Queen of Darkness**, and
+  confirmed that legend says the gods are returning to the world: *“when a god leaves the
+  heavens, it is because they have come into the world.”* Then he **looked toward the tomb.**
+  Full quote in the [Session 10 log](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md). (Session 10) 🧩
 
 ## Probable connection to Session 08 *(inference — not stated at the table)*
 
@@ -63,6 +68,7 @@ against force, is not established.**
 
 ## Open questions
 
+- **Who was his teacher?** (Session 10)
 - **Who is he, and who does he work for?** The
   [dragon army](../factions/black-banners.md) that sacked this tomb, the
   [Seekers](../factions/the-seekers.md), or an expedition of his own?

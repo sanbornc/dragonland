@@ -50,11 +50,19 @@ power fraud or heresy. The party has just openly used it against them.
   away the proof and the Seekers' story becomes true by default — which makes the race to
   [Xak Tsaroth](../locations/xak-tsaroth.md) a fight over **evidence**, not treasure.
   (Session 06)
+- **⭐ The missing stars have names (Session 10).** [The archaeologist](../npcs/the-archaeologist.md),
+  who has charted them, says the two missing constellations are **Paladine, the Valiant
+  Warrior**, and **Takhisis, the Queen of Darkness**. The gods were supposedly gone, *“but their
+  stars were still there”* — until now. *“The old stories say that when a god leaves the
+  heavens, it is because they have come into the world.”* This backs up what the
+  [Forest Master](../npcs/the-forest-master.md) said in Session 06.
 
 ## Open questions
+- **Where in the world are Paladine and Takhisis now**, if the old stories are true? (Session 10)
 - **Whose voice speaks through the [Forest Master](../npcs/the-forest-master.md)** — and is it
   the same one that answers [Boilerdang](../characters/boilerdang-criddlycrotch.md)? (Session 06)
-- **Is "[the Queen](../npcs/the-queen.md)" a god?** If the vanished *Queen of Darkness* is an
+- **Is "[the Queen](../npcs/the-queen.md)" a god?** The *Queen of Darkness* is **Takhisis**
+  (Session 10), but nobody has said she is the same Queen. If the vanished *Queen of Darkness* is an
   old god entering the world, the gathering war may be a god's war. *(Inference, Session 06.)*
 - **Who and what are the Seekers** — and is Hederick their supreme leader or one theocrat among many? Are they the **"new lies"** the Ringmaster's ledger sets against the "old gods"?
 - **Why did divine power go silent — and why is it answering Boilerdang now?** Is his power tied to a specific god (Mishakal? Paladine?), an old spirit, or something else?
@@ -67,3 +75,4 @@ power fraud or heresy. The party has just openly used it against them.
 - [Lord Seeker Elistan](../npcs/elistan.md) — the doctrine's head · [Haven](../locations/haven.md) · [Draconians](../npcs/draconians.md)
 - [Mishakal](../lore/mishakal.md) · [Miracle-bearers](../lore/miracle-bearers.md) · [Boilerdang Criddlycrotch](../characters/boilerdang-criddlycrotch.md)
 - [The Staff & Goldmoon](the-staff-and-goldmoon.md) · [The Dragon Prophecy](../lore/the-dragon-prophecy.md) · [Session 03](../../sessions/03-2026-06-23-the-friendly-bears.md) · [Session 05 — The Missing Stars](../../sessions/05-2026-07-07-the-missing-stars.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

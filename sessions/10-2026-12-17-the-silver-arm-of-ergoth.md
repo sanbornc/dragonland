@@ -23,6 +23,23 @@ over. The party was in the flooding lower chamber of
   the party learned the name is not recorded.)*
 - **The party interviewed [the archaeologist](../wiki/npcs/the-archaeologist.md).** He says the
   arm's **runes say it improves the ability to make magic weapons.**
+- **⭐ The party asked him about the [constellations missing from the
+  sky](../wiki/lore/the-dragon-prophecy.md)** (Session 05). He has been studying them, and he
+  confirms that **legend says the gods are returning to the world.** Verbatim:
+
+  > “The gods have supposedly been gone all our lives. But their stars were still there. My
+  > teacher charted them. I charted them.”
+  >
+  > *They tap two places on the parchment.*
+  >
+  > “Paladine. Takhisis. The Valiant Warrior and the Queen of Darkness. Both missing.”
+  >
+  > “The old stories say that when a god leaves the heavens, it is because they have come into
+  > the world.”
+  >
+  > *They look toward the tomb.*
+
+  *(Recorded exactly as presented. **No interpretation logged.** — 🧩)*
 
 ## New facts learned
 
@@ -33,9 +50,20 @@ over. The party was in the flooding lower chamber of
 - **Its runes say it improves the ability to make magic weapons**, per the archaeologist.
   ([The Silver Arm of Ergoth](../wiki/items/the-silver-arm.md) ·
   [The Archaeologist](../wiki/npcs/the-archaeologist.md))
+- **The two missing constellations are named: Paladine, the Valiant Warrior, and Takhisis, the
+  Queen of Darkness**, per the archaeologist's star charts.
+  ([The Silent Gods & the Seekers](../wiki/quests/the-silent-gods.md) ·
+  [The Dragon Prophecy](../wiki/lore/the-dragon-prophecy.md))
+- **Legend says that when a god leaves the heavens, it has come into the world.** This is a
+  second source for what the [Forest Master](../wiki/npcs/the-forest-master.md) told the party
+  in Session 06.
 
 ## Loose threads
 
+- **⚠️ Which constellations are missing?** Session 05 recorded the **Queen of Darkness** and the
+  **Dragon**; the archaeologist names the **Queen of Darkness** and the **Valiant Warrior**.
+  Whether the Dragon and the Valiant Warrior are the same constellation is not established.
+- **Why did the archaeologist look toward the tomb?** 🧩
 - **How did Hederick rejoin the party**, and why did he run?
 - **What does the arm do in game terms** — and does it have to be worn or attuned to?
 - **Who gets the arm?** Renob is carrying it; it is still unassigned.
