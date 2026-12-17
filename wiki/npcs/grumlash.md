@@ -1,0 +1,30 @@
+---
+name: Grumlash
+aliases: [the new ferry master]
+type: npc
+tags: [troll, ferry, xak-tsaroth-road]
+first-learned: session 10
+---
+
+# Grumlash
+
+A **troll**, and the **new ferry master** at [the ferry tollhouse](../locations/the-ferry-tollhouse.md)
+on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
+
+## What we know
+
+- **He is a troll**, and gave his name as **Grumlash** when
+  [Boilerdang](../characters/boilerdang-criddlycrotch.md) asked. (Session 10)
+- **He is bigger than [the ferry woman](the-ferry-woman.md)**; he **ran her out** and took her
+  position. (Session 10)
+- **He asks nine goat heads as toll:** *“no goats no boats.”* (Session 10) 🧩
+
+## Open questions
+
+- **Why goat heads, and why nine?** (Session 10) 🧩
+- **Is he the reason the ferry is stuck?** Not stated. (Session 10)
+
+## See also
+
+- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md) · [The Ferry Woman](the-ferry-woman.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

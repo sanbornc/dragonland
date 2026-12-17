@@ -80,6 +80,8 @@ over. The party was in the flooding lower chamber of
   people on the raft. **They are worried**: they are **halfway across and cannot get any
   further.**
 - **👵 Aboard are an elderly woman, a middle-aged man and a teenage boy.**
+- **🧌 [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md) asks the troll his name.**
+  It is **[Grumlash](../wiki/npcs/grumlash.md).**
 
 ## New facts learned
 

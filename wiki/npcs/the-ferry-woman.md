@@ -21,15 +21,14 @@ A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the
   acting as ferry master, she said **there is a new ferry master.** *(Whether she failed the
   saving throw is not recorded.)* (Session 10)
 - **She was run out by the new ferry master**, who **is bigger** and **took her position.**
-  She has no name for him. He asks **nine goat heads** as toll. (Session 10)
+  She has no name for him. He is [Grumlash](grumlash.md), a troll, who asks **nine goat heads** as toll. (Session 10)
 - **She says the party should help the people stuck on the ferry.** (Session 10)
 
 ## Open questions
 
-- **What is the new ferry master's name?** (Session 10)
 - **Why did she want the party to be quiet?** (Session 10)
 
 ## See also
 
-- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md)
+- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md) · [Grumlash](grumlash.md)
 - [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)
