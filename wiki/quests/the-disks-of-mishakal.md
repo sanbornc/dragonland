@@ -86,6 +86,12 @@ Mishakal** — and warned that the **dragon army is racing them for the same rel
   around his arm** — and [the archaeologist](../npcs/the-archaeologist.md) says **he has "the
   other part."** See [Wooden Mishakal Token](../items/wooden-mishakal-token.md). (Session 09) 🧩
 
+### Session 10 — a new companion
+
+- **🤝 [The archaeologist](../npcs/the-archaeologist.md) has agreed to join** the search for the
+  Disks, and asked whether the party is interested in forging the
+  [dragonlances](the-dragonlances.md). (Session 10)
+
 ## Open questions
 
 - **Does the sacking mean the Disks are already lost**, or was this tomb a different prize?
@@ -117,3 +123,4 @@ Mishakal** — and warned that the **dragon army is racing them for the same rel
 - [Session 06 — The Promise of Mishakal](../../sessions/06-2026-07-30-the-promise-of-mishakal.md)
 - [Session 07 — The Heart of the Swamp](../../sessions/07-2026-08-11-the-heart-of-the-swamp.md) ·
   [Session 08 — The Tomb of the Two Dragons](../../sessions/08-2026-09-08-the-tomb-of-the-two-dragons.md)
+- [The Dragonlances](the-dragonlances.md) · [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

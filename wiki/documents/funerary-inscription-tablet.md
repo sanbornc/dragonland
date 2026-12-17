@@ -33,13 +33,13 @@ is never named.**)*
 - **The statues called his arm "the hand that forged salvation."** (Session 09)
 - **The crocodile statue said of him: "Not the first. Only the silver hand remains."**
   (Session 09)
+- **The smith forged the [dragonlances](../quests/the-dragonlances.md).** (Session 10)
 
 ## Open questions
 
 - **Who was he?** The inscription avoids naming him. **Why?**
 - **"Not the first"** — not the first smith, not the first burial, not the first to be armed?
-- **What did he forge?** "Armed the world against wings" implies **weapons**, plural, and a
-  **war** — not a single relic.
+- ~~What did he forge?~~ **The dragonlances.** (Session 10)
 - **Does any of it survive**, and is the [dragon army](../factions/black-banners.md) looking
   for it? They sacked this tomb already.
 - **Why is his much-newer burial inside a pre-Cataclysm tomb?**

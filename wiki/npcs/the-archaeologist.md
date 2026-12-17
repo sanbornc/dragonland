@@ -14,7 +14,8 @@ run.** **Name unknown.**
 
 > **Status: ALIVE, NON-HOSTILE, COOPERATING — and INSIDE THE TOMB with the party.** Walked
 > calmly to the tomb after the dragon exploded while the rest of the camp fled, would not enter
-> while the wards were up, and came in once the doors were open.
+> while the wards were up, and came in once the doors were open. **Session 10: he has agreed to
+> join the party** in the search for the [Disks of Mishakal](../quests/the-disks-of-mishakal.md).
 
 ## What we know
 
@@ -56,6 +57,11 @@ run.** **Name unknown.**
   confirmed that legend says the gods are returning to the world: *“when a god leaves the
   heavens, it is because they have come into the world.”* Then he **looked toward the tomb.**
   Full quote in the [Session 10 log](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md). (Session 10) 🧩
+- **🤝 He has agreed to join the party** on the mission to find the
+  [Disks of Mishakal](../quests/the-disks-of-mishakal.md). (Session 10)
+- **⚒️ He asked whether the party is interested in forging the
+  [dragonlances](../quests/the-dragonlances.md)**, since they hold the arm of the smith who
+  forged them and are looking for the Disks. (Session 10)
 
 ## Probable connection to Session 08 *(inference — not stated at the table)*
 

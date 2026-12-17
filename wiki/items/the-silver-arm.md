@@ -67,6 +67,8 @@ Recorded **verbatim** from the DM. 🧩
 
 ## What we know
 
+- **⭐ It is the arm of the blacksmith who forged the
+  [dragonlances](../quests/the-dragonlances.md).** (Session 10)
 - **It is called the Silver Arm of Ergoth.** (Session 10; how the party
   learned the name is not recorded.)
 - **An entire arm — shoulder to fingertips — in articulated plates of pale silver metal.**
@@ -106,7 +108,8 @@ Recorded **verbatim** from the DM. 🧩
 - **How does it improve that, in game terms** — and does it have to be worn or attuned to?
 - **"Not the first"** — not the first *what*? 🧩
 - **Whose arm was it?** A **smith** — **unnamed by design** on the funerary tablet.
-  **What did he forge, and does any of it survive?**
+  He forged the
+  **dragonlances** (Session 10). **Do any survive?**
 - **What is "salvation"** in the statue's phrase? 🧩
 - **Is it safe to touch, take, or wear?** **Renob has handled it and struck with it** —
   **no consequence is recorded either way.** (Session 09)

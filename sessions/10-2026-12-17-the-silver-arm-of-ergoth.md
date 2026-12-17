@@ -43,6 +43,12 @@ over. The party was in the flooding lower chamber of
 - **The Valiant Warrior is the Dragon.** Paladine's constellation is the one Session 05 recorded
   as the **Dragon**, so both accounts describe the same two missing constellations.
 - **[Mishakal](../wiki/lore/mishakal.md) is another of the gods.**
+- **🤝 The archaeologist has agreed to join the party** on the mission to find the
+  [Disks of Mishakal](../wiki/quests/the-disks-of-mishakal.md).
+- **⚒️ He asked whether the party is interested in forging the
+  [dragonlances](../wiki/quests/the-dragonlances.md)**, since they hold the arm of the
+  blacksmith who forged them and are looking for the Disks. *(The party's answer is not yet
+  recorded.)*
 
 ## New facts learned
 
@@ -63,8 +69,15 @@ over. The party was in the flooding lower chamber of
   in Session 06.
 - **Mishakal is another of the gods**, alongside Paladine and Takhisis.
   ([Mishakal](../wiki/lore/mishakal.md))
+- **The archaeologist has joined the party** for the search for the Disks.
+  ([The Archaeologist](../wiki/npcs/the-archaeologist.md))
+- **The Silver Arm belonged to the blacksmith who forged the dragonlances.**
+  ([The Silver Arm of Ergoth](../wiki/items/the-silver-arm.md) ·
+  [The Dragonlances](../wiki/quests/the-dragonlances.md))
 
 ## Loose threads
+
+- **Will the party try to forge the dragonlances?**
 
 - **Why did the archaeologist look toward the tomb?** 🧩
 - **How did Hederick rejoin the party**, and why did he run?

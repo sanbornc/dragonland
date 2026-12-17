@@ -202,7 +202,9 @@ in the flooding tomb, and everyone at **level 8**. See
 [the archaeologist](wiki/npcs/the-archaeologist.md) says its runes say it **improves the ability
 to make magic weapons**. He also names the two missing constellations as **Paladine, the Valiant
 Warrior**, and **Takhisis, the Queen of Darkness**, and says legend holds that a god who leaves
-the heavens has come into the world. See
+the heavens has come into the world. He **has joined the party** to find the Disks of Mishakal.
+The arm belonged to the smith who forged the dragonlances, and he asked whether the party wants
+to [forge them](wiki/quests/the-dragonlances.md). See
 [Session 10 — The Silver Arm of Ergoth](sessions/10-2026-12-17-the-silver-arm-of-ergoth.md).
 
 ## Major threads
