@@ -56,7 +56,7 @@ over. The party was in the flooding lower chamber of
 - **🏛️ They see a building.**
 - **🔔 A bell tolls three times.** 🧩
 - **🍺 The party pretends to be drunk** as they approach the building.
-- **🤫 [A woman](../wiki/npcs/the-ferry-woman.md) tells them to be quiet.**
+- **🤫 [A woman](../wiki/npcs/mara.md) tells them to be quiet.**
 - **🔭 Through a spy glass, [Boilerdang](../wiki/characters/boilerdang-criddlycrotch.md) sees**
   that the building is [a tollhouse for a ferry](../wiki/locations/the-ferry-tollhouse.md).
   The ferry is **in the middle of the river** with **three characters** aboard, trying to get
@@ -86,6 +86,9 @@ over. The party was in the flooding lower chamber of
 - **🧹 [Malix](../wiki/characters/malix.md) brings the elderly woman across.** Her name is
   **[Sister Annette](../wiki/npcs/sister-annette.md).**
 - **🧹 Malix brings the teenage boy across.**
+- **📛 Names:** the boy is **[Pell](../wiki/npcs/pell.md)**, the man is
+  **[Orin](../wiki/npcs/orin.md)**, and the ferry master woman is
+  **[Mara](../wiki/npcs/mara.md).**
 
 ## New facts learned
 
@@ -113,12 +116,12 @@ over. The party was in the flooding lower chamber of
   [The Dragonlances](../wiki/quests/the-dragonlances.md))
 - **There is a ferry tollhouse on the way to Xak Tsaroth, and it has a new ferry master.**
   ([The Ferry Tollhouse](../wiki/locations/the-ferry-tollhouse.md) ·
-  [The Ferry Woman](../wiki/npcs/the-ferry-woman.md))
+  [Mara](../wiki/npcs/mara.md))
 
 ## Loose threads
 
 - **Who is the new ferry master?** She has no name for him.
-- **Who is the man still on the ferry, and who is the boy?** No names recorded.
+- **Is Orin still on the ferry?**
 - **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?

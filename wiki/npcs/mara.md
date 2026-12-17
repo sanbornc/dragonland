@@ -1,15 +1,15 @@
 ---
-name: The Ferry Woman
-aliases: [the former ferry master]
+name: Mara
+aliases: [the ferry woman, the former ferry master]
 type: npc
 tags: [ferry, xak-tsaroth-road, unnamed]
 first-learned: session 10
 ---
 
-# The Ferry Woman
+# Mara
 
 A woman met at [the ferry tollhouse](../locations/the-ferry-tollhouse.md) on the way to
-[Xak Tsaroth](../locations/xak-tsaroth.md). **Name unknown.**
+[Xak Tsaroth](../locations/xak-tsaroth.md). The former ferry master.
 
 ## What we know
 

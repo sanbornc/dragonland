@@ -15,7 +15,7 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 
 - **He is a troll**, and gave his name as **Grumlash** when
   [Boilerdang](../characters/boilerdang-criddlycrotch.md) asked. (Session 10)
-- **He is bigger than [the ferry woman](the-ferry-woman.md)**; he **ran her out** and took her
+- **He is bigger than [Mara](mara.md)**; he **ran her out** and took her
   position. (Session 10)
 - **He asks nine goat heads as toll:** *“no goats no boats.”* (Session 10) 🧩
 - **⚠️ He wants to eat the people on the raft and/or the party.** (Session 10)
@@ -27,5 +27,5 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
 
 ## See also
 
-- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md) · [The Ferry Woman](the-ferry-woman.md)
+- [The Ferry Tollhouse](../locations/the-ferry-tollhouse.md) · [Mara](mara.md)
 - [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)
