@@ -1,13 +1,12 @@
 ---
 session: 10
 date: 2026-12-17
-players-present: [Charlie]
+players-present: [Charlie, Chris, Ryan, TJ, Jason]
 ---
 
 # Session 10 — The Silver Arm of Ergoth
 
-> **In progress.** Being recorded live. The title is a working title, and the player list is
-> not complete yet.
+> **In progress.** Being recorded live. The title is a working title.
 
 ## Recap
 
