@@ -116,6 +116,9 @@ over. The party was in the flooding lower chamber of
 - **🔮 [Malix](../wiki/characters/malix.md) attacks and hits.** His **dire wolf misses.**
 - **🗡️ [Riverwind](../wiki/npcs/riverwind.md) attacks and misses.
   [Goldmoon](../wiki/npcs/goldmoon.md) misses as well.**
+- **💥 Grumlash attacks [Vaelor](../wiki/characters/vaelor-grinward.md)** and does some damage.
+- **✨ The Spirit Guardians damage Grumlash.**
+- **⚔️ Vaelor attacks.** *(Result not yet recorded.)*
 
 ## New facts learned
 
