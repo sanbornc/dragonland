@@ -21,11 +21,15 @@ A tollhouse for a river ferry, on the road the party believes leads to
   should help them. (Session 10)
 - **[The ferry woman](../npcs/the-ferry-woman.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
+- **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with
+  it, and **it did not move.** (Session 10)
+- **A large character came out and asked for nine tolls; the toll is a head.** (Session 10) 🧩
 
 ## Open questions
 
 - **Who are the three on the ferry**, and why are they struggling? (Session 10)
-- **Who is the new ferry master?** (Session 10)
+- **Who is the new ferry master**, and is he the large character demanding the toll? (Session 10)
+- **Why did the ferry not move?** (Session 10)
 
 ## See also
 

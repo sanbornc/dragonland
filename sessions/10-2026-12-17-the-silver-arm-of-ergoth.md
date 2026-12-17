@@ -69,6 +69,10 @@ over. The party was in the flooding lower chamber of
 - **❓ The party asks who the new ferry master is.** She has **no name for him.** He is
   **bigger**, he **ran her out**, and he **took her position.**
 - **🆘 She says the party should help the people stuck on the ferry.**
+- **⚙️ [Renob](../wiki/characters/renob.md) uses the crank** to try to move the ferry across.
+  **It does not move.**
+- **👹 A large character comes out and asks for nine tolls. The toll is a head.** 🧩
+- **🏃 Renob runs and hides.**
 
 ## New facts learned
 
@@ -102,6 +106,8 @@ over. The party was in the flooding lower chamber of
 
 - **Who is the new ferry master?** She has no name for him.
 - **Who are the three on the struggling ferry?**
+- **Is the large character the new ferry master?** Not stated.
+- **Nine tolls, each a head** — whose heads, and why nine? 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?
 - **Will the party try to forge the dragonlances?** Undecided.
