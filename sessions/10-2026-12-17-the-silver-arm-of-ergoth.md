@@ -73,6 +73,8 @@ over. The party was in the flooding lower chamber of
   **It does not move.**
 - **👹 A large character comes out and asks for nine tolls. The toll is a head.** 🧩
 - **🏃 Renob runs and hides.**
+- **🐐 The large character is the new ferry master.** He clarifies that the toll is **goat
+  heads** — nine of them.
 
 ## New facts learned
 
@@ -106,8 +108,7 @@ over. The party was in the flooding lower chamber of
 
 - **Who is the new ferry master?** She has no name for him.
 - **Who are the three on the struggling ferry?**
-- **Is the large character the new ferry master?** Not stated.
-- **Nine tolls, each a head** — whose heads, and why nine? 🧩
+- **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?
 - **Will the party try to forge the dragonlances?** Undecided.
