@@ -9,9 +9,9 @@ first-learned: session 10
 
 # The Dragonlances
 
-**Status: raised, not yet accepted.** [The archaeologist](../npcs/the-archaeologist.md) asked
-the party whether they are interested in **forging the dragonlances.** Their answer is not
-recorded.
+**Status: offered; the party is undecided.** [The archaeologist](../npcs/the-archaeologist.md) asked
+the party whether they are interested in **forging the dragonlances.** They are
+**unsure.** (Session 10)
 
 ## What we know
 
@@ -24,7 +24,7 @@ recorded.
 
 ## Open questions
 
-- **Does the party want to forge them?**
+- **Does the party want to forge them?** Undecided as of Session 10.
 - **What is needed to forge a dragonlance** — materials, a forge, a smith, the Disks?
 - **Do the Disks of Mishakal say how?**
 - **Who would wield the arm**, and does it have to be worn? Renob is carrying it.

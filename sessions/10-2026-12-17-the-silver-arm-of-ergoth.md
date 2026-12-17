@@ -47,8 +47,7 @@ over. The party was in the flooding lower chamber of
   [Disks of Mishakal](../wiki/quests/the-disks-of-mishakal.md).
 - **⚒️ He asked whether the party is interested in forging the
   [dragonlances](../wiki/quests/the-dragonlances.md)**, since they hold the arm of the
-  blacksmith who forged them and are looking for the Disks. *(The party's answer is not yet
-  recorded.)*
+  blacksmith who forged them and are looking for the Disks. **The party is unsure.**
 
 ## New facts learned
 
@@ -77,7 +76,7 @@ over. The party was in the flooding lower chamber of
 
 ## Loose threads
 
-- **Will the party try to forge the dragonlances?**
+- **Will the party try to forge the dragonlances?** Undecided.
 
 - **Why did the archaeologist look toward the tomb?** 🧩
 - **How did Hederick rejoin the party**, and why did he run?
