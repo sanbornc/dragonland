@@ -76,6 +76,9 @@ over. The party was in the flooding lower chamber of
 - **🐐 The large character is the new ferry master.** He clarifies that the toll is **goat
   heads** — nine of them.
 - **🚫 The ferry master says:** *“no goats no boats”*
+- **🧹 [Malix](../wiki/characters/malix.md) flies to the middle** of the river and talks to the
+  people on the raft. **They are worried**: they are **halfway across and cannot get any
+  further.**
 
 ## New facts learned
 
