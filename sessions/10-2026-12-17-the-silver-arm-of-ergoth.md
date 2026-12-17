@@ -49,6 +49,13 @@ over. The party was in the flooding lower chamber of
   [dragonlances](../wiki/quests/the-dragonlances.md)**, since they hold the arm of the
   blacksmith who forged them and are looking for the Disks. **The party is unsure.**
 
+### The next day — on the road
+
+- **🚶 The party is travelling**, following **tracks they believe head to the city.** *(Which
+  city is not stated.)*
+- **🏛️ They see a building.**
+- **🔔 A bell tolls three times.** 🧩
+
 ## New facts learned
 
 - **Hederick is still with the party.**
@@ -76,6 +83,8 @@ over. The party was in the flooding lower chamber of
 
 ## Loose threads
 
+- **What is the building**, and who or what rang the bell three times? 🧩
+- **Where do the tracks lead**, and who made them?
 - **Will the party try to forge the dragonlances?** Undecided.
 
 - **Why did the archaeologist look toward the tomb?** 🧩
