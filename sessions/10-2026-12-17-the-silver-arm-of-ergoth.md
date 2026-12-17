@@ -102,6 +102,7 @@ over. The party was in the flooding lower chamber of
 - **🎯 From [Pip](../wiki/characters/pip-tumblewhistle.md)'s Hunter's Mark, the party knows
   Grumlash is vulnerable to acid and fire.** The party also knows he is **very tough.**
 - **🐺 [Malix](../wiki/characters/malix.md) summons a dire wolf to attack.**
+- **🗡️ [Riverwind](../wiki/npcs/riverwind.md) attacks and misses.**
 
 ## New facts learned
 
