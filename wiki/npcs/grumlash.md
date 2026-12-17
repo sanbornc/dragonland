@@ -2,7 +2,8 @@
 name: Grumlash
 aliases: [the new ferry master]
 type: npc
-tags: [troll, ferry, xak-tsaroth-road]
+tags: [troll, ferry, xak-tsaroth-road, deceased]
+status: deceased
 first-learned: session 10
 ---
 
@@ -10,6 +11,8 @@ first-learned: session 10
 
 A **troll**, and the **new ferry master** at [the ferry tollhouse](../locations/the-ferry-tollhouse.md)
 on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
+
+> **💀 Status: DEAD.** Killed by the party in Session 10.
 
 ## What we know
 
@@ -27,6 +30,7 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
   [Pip](../characters/pip-tumblewhistle.md)'s Hunter's Mark. (Session 10)
 - **💪 He is very tough.** (Session 10)
 - **🌳 He swings a tree, and has legendary actions**: he used one to swing it. (Session 10)
+- **💀 The party killed him.** (Session 10)
 
 ## Open questions
 

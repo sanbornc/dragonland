@@ -118,7 +118,8 @@ over. The party was in the flooding lower chamber of
   [Goldmoon](../wiki/npcs/goldmoon.md) misses as well.**
 - **💥 Grumlash attacks [Vaelor](../wiki/characters/vaelor-grinward.md)** and does some damage.
 - **✨ The Spirit Guardians damage Grumlash.**
-- **⚔️ Vaelor attacks.** *(Result not yet recorded.)*
+- **⚔️ Vaelor attacks.**
+- **💀 GRUMLASH IS KILLED.** *(Who landed the final blow is not recorded.)*
 
 ## New facts learned
 
