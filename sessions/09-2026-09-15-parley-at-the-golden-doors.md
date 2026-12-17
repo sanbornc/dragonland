@@ -454,7 +454,7 @@ of them may be mages.** Everything above counts only what has actually engaged.
   UNDERSTANDING.** *(DM, group chat. The **crocodile** and **jackal** domains are **not
   given**.)* 🧩
 - **🏃 Hederick fled the tomb.** He **led the way in willingly** and then **ran out** — but
-  **he is still with the party.** *(Confirmed by Charlie, 2026-12-17.)*
+  **he is still with the party.** (Session 10)
   ([High Theocrat Hederick](../wiki/npcs/high-theocrat-hederick.md))
 - **🗿 ALL FOUR STATUES ARE IDENTIFIED: a CROCODILE, a FALCON (“bird-headed”), a
   CAT-HEADED one, and a JACKAL-HEADED one.** All four are **animate**, all four **speak**, and all four

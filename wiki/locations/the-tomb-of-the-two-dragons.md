@@ -257,7 +257,7 @@ down.**
   (Session 09)
 - **~~🤍 What do the runes on [the silver arm](../items/the-silver-arm.md) say?~~** — that it
   **improves the ability to make magic weapons**, per
-  [the archaeologist](../npcs/the-archaeologist.md). *(Reported by Charlie, 2026-12-17.)*
+  [the archaeologist](../npcs/the-archaeologist.md). (Session 10)
 - **“Not the first” — not the first what?** (Session 09)
 - **🐦 Why did the bird statue address Hederick?** (Session 09)
 - **🗣️ Who or what spoke when Dispel Magic was cast?** (Session 09)
@@ -280,3 +280,4 @@ down.**
 - [The Disks of Mishakal](../quests/the-disks-of-mishakal.md)
 - [Session 08 — The Tomb of the Two Dragons](../../sessions/08-2026-09-08-the-tomb-of-the-two-dragons.md)
 - [Session 09 — Parley at the Golden Doors](../../sessions/09-2026-09-15-parley-at-the-golden-doors.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)

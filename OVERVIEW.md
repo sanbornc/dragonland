@@ -197,6 +197,12 @@ wings."* Hederick **fled the tomb** mid-trial, but is **still with the party**. 
 in the flooding tomb, and everyone at **level 8**. See
 [Session 09 — Parley at the Golden Doors](sessions/09-2026-09-15-parley-at-the-golden-doors.md).
 
+**Session 10** (in progress) picks up after the trial. The arm is named
+**[the Silver Arm of Ergoth](wiki/items/the-silver-arm.md)**, and
+[the archaeologist](wiki/npcs/the-archaeologist.md) says its runes say it **improves the ability
+to make magic weapons**. See
+[Session 10 — The Silver Arm of Ergoth](sessions/10-2026-12-17-the-silver-arm-of-ergoth.md).
+
 ## Major threads
 
 - **The gathering war** — unmarked black-banner armies massing eastward; their

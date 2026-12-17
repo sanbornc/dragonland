@@ -67,8 +67,8 @@ Recorded **verbatim** from the DM. 🧩
 
 ## What we know
 
-- **It is called the Silver Arm of Ergoth.** *(Reported by Charlie, 2026-12-17; how the party
-  learned the name is not recorded.)*
+- **It is called the Silver Arm of Ergoth.** (Session 10; how the party
+  learned the name is not recorded.)
 - **An entire arm — shoulder to fingertips — in articulated plates of pale silver metal.**
   **Not a gauntlet. Not armor.** (Session 09)
 - **It is untouched by age**, while the body it lay with has gone to powder. (Session 09)
@@ -76,7 +76,7 @@ Recorded **verbatim** from the DM. 🧩
   them. (Session 09)
 - **⚒️ The runes say it improves the ability to make magic weapons**, according to
   [the archaeologist](../npcs/the-archaeologist.md), whom the party interviewed. The exact
-  wording and any game mechanics are not recorded. *(Reported by Charlie, 2026-12-17.)*
+  wording and any game mechanics are not recorded. (Session 10)
 - **The occupant of the sarcophagus is gone** — dust, linen, and fragments of bone near the
   shoulders and ribs. (Session 09)
 - **The tomb is pre-Cataclysm; the sarcophagus is much newer**, per
@@ -102,7 +102,7 @@ Recorded **verbatim** from the DM. 🧩
 ## Open questions 🧩
 
 - **~~What do the runes say?~~** — that it **improves the ability to make magic weapons**, per
-  the archaeologist. *(Reported by Charlie, 2026-12-17.)*
+  the archaeologist. (Session 10)
 - **How does it improve that, in game terms** — and does it have to be worn or attuned to?
 - **"Not the first"** — not the first *what*? 🧩
 - **Whose arm was it?** A **smith** — **unnamed by design** on the funerary tablet.
@@ -120,3 +120,4 @@ Recorded **verbatim** from the DM. 🧩
 - [The Tomb of the Two Dragons](../locations/the-tomb-of-the-two-dragons.md) — where it lies
 - [The Archaeologist](../npcs/the-archaeologist.md) · [Wooden Mishakal Token](wooden-mishakal-token.md)
 - [Session 09 — Parley at the Golden Doors](../../sessions/09-2026-09-15-parley-at-the-golden-doors.md)
+- [Session 10 — The Silver Arm of Ergoth](../../sessions/10-2026-12-17-the-silver-arm-of-ergoth.md)
