@@ -26,7 +26,10 @@ A tollhouse for a river ferry, on the road the party believes leads to
 - **⚠️ Grumlash wants to eat them and/or the party.** (Session 10)
 - **[Malix](../characters/malix.md) brought the elderly woman,
   [Sister Annette](../npcs/sister-annette.md), across.** (Session 10)
-- **Malix then brought the teenage boy across.** (Session 10)
+- **Malix then brought the teenage boy across**, and then Orin. All three are off the ferry.
+  (Session 10)
+- **The party tricked [Grumlash](../npcs/grumlash.md) into thinking they fell in the water.**
+  (Session 10)
 - **[Mara](../npcs/mara.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
 - **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with

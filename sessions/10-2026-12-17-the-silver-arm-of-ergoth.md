@@ -89,6 +89,9 @@ over. The party was in the flooding lower chamber of
 - **📛 Names:** the boy is **[Pell](../wiki/npcs/pell.md)**, the man is
   **[Orin](../wiki/npcs/orin.md)**, and the ferry master woman is
   **[Mara](../wiki/npcs/mara.md).**
+- **🧹 Malix brings Orin across.** All three are off the ferry.
+- **🎭 The party tricks [Grumlash](../wiki/npcs/grumlash.md) into thinking they fell in the
+  water.**
 
 ## New facts learned
 
@@ -121,7 +124,6 @@ over. The party was in the flooding lower chamber of
 ## Loose threads
 
 - **Who is the new ferry master?** She has no name for him.
-- **Is Orin still on the ferry?**
 - **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?

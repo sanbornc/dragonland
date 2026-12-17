@@ -14,7 +14,7 @@ The **middle-aged man** stranded on the ferry at [the ferry tollhouse](../locati
 
 - **He was one of three people stuck halfway across the river**, with
   [Sister Annette](sister-annette.md). (Session 10)
-- **Whether he has been brought across yet is not recorded.** (Session 10)
+- **[Malix](../characters/malix.md) brought him across.** (Session 10)
 
 ## See also
 

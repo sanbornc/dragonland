@@ -19,6 +19,8 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
   position. (Session 10)
 - **He asks nine goat heads as toll:** *“no goats no boats.”* (Session 10) 🧩
 - **⚠️ He wants to eat the people on the raft and/or the party.** (Session 10)
+- **The party tricked him into thinking the three from the raft fell in the water.**
+  (Session 10)
 
 ## Open questions
 
