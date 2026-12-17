@@ -120,6 +120,12 @@ over. The party was in the flooding lower chamber of
 - **✨ The Spirit Guardians damage Grumlash.**
 - **⚔️ Vaelor attacks.**
 - **💀 GRUMLASH IS KILLED.** **[Malix](../wiki/characters/malix.md) landed the killing blow with Fire Bolt.**
+- **💰 Loot**, from a mud-caked sack inside the tollhouse (DM's post):
+  - **120 gp** in mixed toll coins
+  - **Four river-polished gemstones**, **25 gp** each
+  - **Waterproof leather map case** with an old map of the local waterways
+  - Stolen belt buckles, cooking pots and mismatched boots
+  - **[Rootbound Band](../wiki/items/rootbound-band.md)**, an uncommon magic wristband
 
 ## New facts learned
 

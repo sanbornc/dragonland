@@ -31,6 +31,8 @@ A tollhouse for a river ferry, on the road the party believes leads to
 - **The party tricked [Grumlash](../npcs/grumlash.md) into thinking they fell in the water.**
   (Session 10)
 - **💀 The party killed Grumlash.** (Session 10)
+- **His loot was in a mud-caked sack inside the tollhouse**, including the
+  [Rootbound Band](../items/rootbound-band.md) and a map of the local waterways. (Session 10)
 - **[Mara](../npcs/mara.md)** is here. She says **a new ferry master**,
   who is bigger, **ran her out** and took her position. She has no name for him. (Session 10)
 - **The ferry has a crank.** [Renob](../characters/renob.md) tried to move the ferry across with
