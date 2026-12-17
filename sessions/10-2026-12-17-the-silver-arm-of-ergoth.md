@@ -101,6 +101,7 @@ over. The party was in the flooding lower chamber of
 - **🔮 [Malix](../wiki/characters/malix.md) tries a Chromatic Orb and misses.**
 - **🎯 From [Pip](../wiki/characters/pip-tumblewhistle.md)'s Hunter's Mark, the party knows
   Grumlash is vulnerable to acid and fire.** The party also knows he is **very tough.**
+- **🐺 [Malix](../wiki/characters/malix.md) summons a dire wolf to attack.**
 
 ## New facts learned
 
