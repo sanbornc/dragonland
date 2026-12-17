@@ -85,6 +85,7 @@ over. The party was in the flooding lower chamber of
 - **🍖 Grumlash wants to eat the people on the raft, the party, or both.**
 - **🧹 [Malix](../wiki/characters/malix.md) brings the elderly woman across.** Her name is
   **[Sister Annette](../wiki/npcs/sister-annette.md).**
+- **🧹 Malix brings the teenage boy across.**
 
 ## New facts learned
 
@@ -117,7 +118,7 @@ over. The party was in the flooding lower chamber of
 ## Loose threads
 
 - **Who is the new ferry master?** She has no name for him.
-- **Who are the man and the boy still on the ferry?** No names recorded.
+- **Who is the man still on the ferry, and who is the boy?** No names recorded.
 - **Why nine goat heads?** 🧩
 - **Who or what rang the bell three times?** 🧩
 - **Where do the tracks lead**, and who made them?
