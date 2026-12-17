@@ -98,6 +98,9 @@ over. The party was in the flooding lower chamber of
   damage.
 - **🙈 [Renob](../wiki/characters/renob.md), next, continues to hide by
   [Mara](../wiki/npcs/mara.md).**
+- **🔮 [Malix](../wiki/characters/malix.md) tries a Chromatic Orb and misses.**
+- **🎯 From [Pip](../wiki/characters/pip-tumblewhistle.md)'s Hunter's Mark, the party knows
+  Grumlash is vulnerable to acid and fire.** The party also knows he is **very tough.**
 
 ## New facts learned
 
@@ -126,6 +129,8 @@ over. The party was in the flooding lower chamber of
 - **There is a ferry tollhouse on the way to Xak Tsaroth, and it has a new ferry master.**
   ([The Ferry Tollhouse](../wiki/locations/the-ferry-tollhouse.md) ·
   [Mara](../wiki/npcs/mara.md))
+- **Grumlash is vulnerable to acid and fire, and very tough.**
+  ([Grumlash](../wiki/npcs/grumlash.md))
 
 ## Loose threads
 

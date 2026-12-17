@@ -23,6 +23,9 @@ on the way to [Xak Tsaroth](../locations/xak-tsaroth.md).
   (Session 10)
 - **He went to look, got angry, and declared that the party is his lunch now.** (Session 10)
 - **⚔️ The party rolled initiative and is fighting him.** (Session 10)
+- **🔥 He is vulnerable to acid and fire**, learned from
+  [Pip](../characters/pip-tumblewhistle.md)'s Hunter's Mark. (Session 10)
+- **💪 He is very tough.** (Session 10)
 
 ## Open questions
 
